@@ -1,6 +1,6 @@
-Welcome to the GestaoEmpresa wiki!
+# Welcome to the GestaoEmpresa wiki!
 
-Documento de folha de estilo e design:   
+## Documento de folha de estilo e design:   
 
 Técnicas de Programação
 Grupo 4
