@@ -6,34 +6,36 @@ Técnicas de Programação
 Grupo 4
 Documento de estilo e design
 
-Nomes:
--Todas as variáveis devem ter seus nomes em inglês
--Todas as branches, commits e issues devem ser escritos em inglês
--Os nomes de variáveis e métodos devem ser escritos na regra “mixedCase”, com nomes significativos:
-  1. float thisIsAVariable
-  2. void methodOne
--Os nomes de classes devem seguir a regra CamelCase:
-  1. class MyClass
--Os nomes de constantes devem ser com todas as letras maiúsculas, separando as palavras por um ‘_’:
+1) Nomes:
+- Todas as variáveis devem ter seus nomes em inglês;
+- Todas as branches, commits e issues devem ser escritos em inglês;
+- Os nomes de variáveis devem ser escritos na regra “mixedCase”, com nomes significativos:
+  1. float thisIsAVariable;
+- Os nomes de funções devem ser escritos na regra “mixedCase”, com nomes significativos:
+  1. void methodOne;
+- Os nomes de classes devem seguir a regra CamelCase:
+  1. class MyClass;
+- Os nomes de constantes devem ser com letras maiúsculas, separando as palavras por um ‘_’:
   1. const int NUMBER_PEOPLE;
 
 
-Strings:
--Deve-se usar aspas duplas("") em vez de ('') em todos os casos possíveis:
-  private String teste = "My new string with double quotes"
+2) Strings:
+- Deve-se usar aspas duplas("") em vez de ('') em todos os casos possíveis:
+  1. str = "My new string with double quotes"
 
 
-Parênteses:
--Deve-se utilizar em todos os seguintes casos:
-  1. Condicionais: if(valueTotal == valueMonth and valueMonth == valueDay)
-  2. Utilização de funções definidas pela equipe: type myFunction(type argument)
-  3. Funções da classe: Class.new(parameter) / Class.function(parameter)
+3) Parênteses:
+- Deve-se utilizar em todos os seguintes casos:
+•	Condicionais:
+1.	if (valueTotal == valueMonth && valueMonth == valueDay)
+•	Funções:
+  2.   void rankingEnade(int value) 
 
 
-Chaves:
--Deve-se abrir as chaves na linha abaixo:
+4) Chaves:
+- Deve-se abrir as chaves na linha abaixo:
   1. Condicionais:
-  if(valueTotal == valueMonth and valueMonth == valueDay)
+  if (valueTotal == valueMonth and valueMonth == valueDay)
   {
     // Do Something
   }
@@ -43,35 +45,40 @@ Chaves:
     // Do Something Else
   }
   3. Em classes:
-  class MyClass
+  class SchoolEnade
   {
     // To Do
   }
 
 
-Espaçamento:
--Deve-se colocar um espaço em branco (' ') após cada variável, em chamadas de métodos
-  1. if(t == a) #espaço entre o t e o igual e entre o igual e o a
-  2. myFunction(argument1, argument2) #após a vírgula, nesse caso.
--Ao utilizar o caractere ‘&’ para indicar passagem de parâmetro por referência, deve ser colocar o ‘&’ junto com o nome da variável
-  1. void someFunction(int &referenceVariable)
--Ao realizar um comentário
+5) Espaçamento:
+- Deve-se colocar um espaço em branco (' ') nos seguintes casos:
+  1. Condicionais (após o if e entre as variáveis):
+if (schoolBase > schoolCompare)
+  2. Funções (entre os parâmetros):
+cleanFields (allFields, personEnterprise)
+  3. Ao utilizar o caractere ‘&’ para indicar passagem de parâmetro por referência, deve ser colocar o ‘&’ junto com o nome da variável:
+void schoolDepartmentRanking (int &referenceVariable)
+   4. Comentário:
   1. // This is important
-  2. /* Variables definition */
--Entre as variáveis envolvidas numa operação matemática:
-  1. (value * amount) / (quantityPeople + quantityAnimals)
-  2. (“O valor do mês é” + value);
--Não deve-se colocar um espaço em branco após um parênteses ou aspas duplas:
-  1. (“Digite novamente!”);
+  2. /* This is a two-line
+block of comment*/
+   5. Operação matemática:
+  1. (value * amount) / (quantityPeople + quantityEmployees)
+  2. (“O valor do mês é” + valueMonth);
+- Não deve-se colocar um espaço em branco após um parênteses ou aspas duplas:
+  strAviso = (“Digite novamente!”);
 
-
--Não deve haver uma quebra de linha extra entre a declaração de uma função e o início do 'código', propriamente dito:
-  1.  if(variable == anotherVariable)
+6) Quebra de linha:
+- Não deve haver uma quebra de linha extra entre a declaração de uma função e o início do código:
+  1.  if(quantityProduct == quantityStorage)
       {
         // ToDo
       }
 
-Comentários:
--Toda função deve ter um bloco de comentário em inglês explicativo iniciando com ‘/*’ e finalizando com ‘*/’:
-  1. /* This function calculates the amount of money */
+7) Comentários:
+- Toda função deve ter um bloco de comentário em inglês explicativo iniciando com ‘/*’ e finalizando com ‘*/’:
+  1. /* This function calculates the profit
+of the month in the sales department */
+- Todo bloco possui um comentário explicativo
   2. // This sum calculates the amount of money
