@@ -25,10 +25,10 @@ Documento de estilo e design
 
 
 3) Parênteses:
-- Deve-se utilizar em todos os seguintes casos:
-•	Condicionais:
+- Deve-se utilizar em todos os seguintes casos:   
+•	Condicionais:   
   1.   if (valueTotal == valueMonth && valueMonth == valueDay)
-•	Funções:
+•	Funções:   
   2.   void rankingEnade(int value) 
 
 
@@ -60,12 +60,12 @@ _cleanFields (allFields, personEnterprise)_
   3. Ao utilizar o caractere ‘&’ para indicar passagem de parâmetro por referência, deve ser colocar o ‘&’ junto com o nome da variável:
 _void schoolDepartmentRanking (int &referenceVariable)_
   4. Comentário:
-  1. _// This is important_
-  2. _/* This is a two-line_
+     1. _// This is important_
+     2. _/* This is a two-line_
 block of comment*/
-   5. Operação matemática:
-  1. _(value * amount) / (quantityPeople + quantityEmployees)_
-  2. _(“O valor do mês é” + valueMonth);_
+  5. Operação matemática:
+     1. _(value * amount) / (quantityPeople + quantityEmployees)_
+     2. _(“O valor do mês é” + valueMonth);_
 - Não deve-se colocar um espaço em branco após um parênteses ou aspas duplas:
   _strWarning = (“Digite novamente!”);_
 
