@@ -24,7 +24,7 @@ Documento de estilo e design
   1. _observationDespense = "Essa compra foi realizada mês passado."_
 
 
-3) Parênteses:
+3) Parênteses:   
 •Condicionais:   
     1. if (valueTotal == valueMonth && valueMonth == valueDay)   
 •Funções:   
