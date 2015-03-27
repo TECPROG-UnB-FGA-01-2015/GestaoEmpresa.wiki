@@ -75,12 +75,12 @@ block of comment*/
 
 6) Quebra de linha:
 - Não deve haver uma quebra de linha extra entre a declaração de uma função e o início do código:
-  1.  _if(quantityProduct == quantityStorage)_
+      _if(quantityProduct == quantityStorage)_
       _{_
         _// ToDo_
       _}_
 - Deve haver uma quebra de linha extra entre blocos de programação:
-  2.  _for(estado = 0; estado < numeroEstadosPais; estado = estado + 1)_   
+      _for(estado = 0; estado < numeroEstadosPais; estado = estado + 1)_   
       _{_   
          _// ToDo_   
       _}_   
@@ -91,7 +91,7 @@ block of comment*/
       _}_   
 
  - Deve haver uma quebra de linha entre os parâmetros dos construtores:
-  3.  _public Client(String name,_    
+      _public Client(String name,_    
                     _String cpf,_    
                     _String telephone,_    
                     _String age,_     
