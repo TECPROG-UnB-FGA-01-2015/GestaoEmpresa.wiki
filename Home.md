@@ -35,20 +35,20 @@ Documento de estilo e design
 4) Chaves:
 - Deve-se abrir as chaves na linha abaixo:
   1. Condicionais:
-  _if (valueTotal == valueMonth and valueMonth == valueDay)  _
-  _{  _
-    _// Do Something  _
-  _}  _
+  _if (valueTotal == valueMonth and valueMonth == valueDay)_   
+  _{_   
+    _// Do Something_  
+  _}_   
   2. Em funções:
-  _type_of_function myFunction(type_of_argument argument)_
-  _{_
-    _// Do Something Else_
-  _}_
+  _type_of_function myFunction(type_of_argument argument)_   
+  _{_   
+    _// Do Something Else_   
+  _}_   
   3. Em classes:
-  _class SchoolEnade  _
-  _{  _
-    _// To Do  _
-  _}  _
+  _class SchoolEnade_   
+  _{_    
+    _// To Do_   
+  _}_    
 
 
 5) Espaçamento:
@@ -85,15 +85,16 @@ block of comment*/
       _{_   
          _// ToDo_   
       _}_   
+
  - Deve haver uma quebra de linha entre os parâmetros dos construtores:
-  3.  _public Client(String name,_
-      _              String cpf,_
-                    _String telephone,_
-                    _String age,_
-                    _Address address)_
-      _{_
-          _// Constructor_
-      _}_
+  3.  _public Client(String name,_    
+      _              String cpf,_    
+                    _String telephone,_    
+                    _String age,_     
+                    _Address address)_     
+      _{_    
+          _// Constructor_   
+      _}_   
 
 7) Comentários:
 - Toda função deve ter um bloco de comentário em inglês explicativo iniciando com ‘/*’ e finalizando com ‘*/’:
