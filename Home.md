@@ -27,7 +27,7 @@ Documento de estilo e design
 3) Parênteses:
 - Deve-se utilizar em todos os seguintes casos:
 •	Condicionais:
-1.	if (valueTotal == valueMonth && valueMonth == valueDay)
+  1.   if (valueTotal == valueMonth && valueMonth == valueDay)
 •	Funções:
   2.   void rankingEnade(int value) 
 
@@ -35,20 +35,20 @@ Documento de estilo e design
 4) Chaves:
 - Deve-se abrir as chaves na linha abaixo:
   1. Condicionais:
-  _if (valueTotal == valueMonth and valueMonth == valueDay)_
-  _{_
-    _// Do Something_
-  _}_
+  _if (valueTotal == valueMonth and valueMonth == valueDay)  _
+  _{  _
+    _// Do Something  _
+  _}  _
   2. Em funções:
   _type_of_function myFunction(type_of_argument argument)_
   _{_
     _// Do Something Else_
   _}_
   3. Em classes:
-  _class SchoolEnade_
-  _{_
-    _// To Do_
-  _}_
+  _class SchoolEnade  _
+  _{  _
+    _// To Do  _
+  _}  _
 
 
 5) Espaçamento:
@@ -59,7 +59,7 @@ _if (schoolBase > schoolCompare)_
 _cleanFields (allFields, personEnterprise)_
   3. Ao utilizar o caractere ‘&’ para indicar passagem de parâmetro por referência, deve ser colocar o ‘&’ junto com o nome da variável:
 _void schoolDepartmentRanking (int &referenceVariable)_
-   4. Comentário:
+  4. Comentário:
   1. _// This is important_
   2. _/* This is a two-line_
 block of comment*/
@@ -76,15 +76,15 @@ block of comment*/
         _// ToDo_
       _}_
 - Deve haver uma quebra de linha extra entre blocos de programação:
-  2.  _for(estado = 0; estado < numeroEstadosPais; estado = estado + 1)_
-      _{_
-         _// ToDo_
-      _}_
+  2.  _for(estado = 0; estado < numeroEstadosPais; estado = estado + 1)_   
+      _{   _   
+         _// ToDo   _   
+      _}   _   
 
-      _for(escola = 0; escola < numeroEscolaEstado; escola = escola + 1)_
-      _{_
-         _// ToDo_
-      _}_
+      _for(escola = 0; escola < numeroEscolaEstado; escola = escola + 1)_   
+      _{_   
+         _// ToDo_   
+      _}_   
  - Deve haver uma quebra de linha entre os parâmetros dos construtores:
   3.  _public Client(String name,_
       _              String cpf,_
