@@ -81,9 +81,9 @@ block of comment*/
       _}_
 - Deve haver uma quebra de linha extra entre blocos de programação:
   2.  _for(estado = 0; estado < numeroEstadosPais; estado = estado + 1)_   
-      _{   _   
-         _// ToDo   _   
-      _}   _   
+      _{_   
+         _// ToDo_   
+      _}_   
 
       _for(escola = 0; escola < numeroEscolaEstado; escola = escola + 1)_   
       _{_   
@@ -92,7 +92,7 @@ block of comment*/
 
  - Deve haver uma quebra de linha entre os parâmetros dos construtores:
   3.  _public Client(String name,_    
-      _              String cpf,_    
+      _                           String cpf,_    
                     _String telephone,_    
                     _String age,_     
                     _Address address)_     
