@@ -27,7 +27,7 @@ Documento de estilo e design
 3) Parênteses:
 - Deve-se utilizar em todos os seguintes casos:   
 •	Condicionais:   
-  1.   if (valueTotal == valueMonth && valueMonth == valueDay)
+  1.   if (valueTotal == valueMonth && valueMonth == valueDay)   
 •	Funções:   
   2.   void rankingEnade(int value) 
 
