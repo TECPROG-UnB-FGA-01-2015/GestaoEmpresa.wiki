@@ -18,11 +18,13 @@ Documento de estilo e design
 - Os nomes de constantes devem ser com letras maiúsculas, separando as palavras por um ‘_’:
   1. _const int NUMBER_PEOPLE;_
 
+***
 
 2) Strings:
 - Deve-se usar aspas duplas("") em vez de ('') em todos os casos possíveis:
   1. _observationDespense = "Essa compra foi realizada mês passado."_
 
+***
 
 3) Parênteses:   
   1. •Condicionais:   
@@ -31,7 +33,6 @@ Documento de estilo e design
                    void rankingEnade(int value) 
 
 ***
-
 
 4) Chaves:
 - Deve-se abrir as chaves na linha abaixo:
@@ -51,6 +52,7 @@ Documento de estilo e design
     _// To Do_   
   _}_    
 
+***
 
 5) Espaçamento:
 - Deve-se colocar um espaço em branco (' ') nos seguintes casos:
@@ -69,6 +71,8 @@ block of comment*/
      2. _(“O valor do mês é” + valueMonth);_
 - Não deve-se colocar um espaço em branco após um parênteses ou aspas duplas:
   _strWarning = (“Digite novamente!”);_
+
+***
 
 6) Quebra de linha:
 - Não deve haver uma quebra de linha extra entre a declaração de uma função e o início do código:
@@ -96,6 +100,8 @@ block of comment*/
       _{_    
           _// Constructor_   
       _}_   
+
+***
 
 7) Comentários:
 - Toda função deve ter um bloco de comentário em inglês explicativo iniciando com ‘/*’ e finalizando com ‘*/’:
