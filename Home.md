@@ -28,7 +28,9 @@ Documento de estilo e design
   1. •Condicionais:   
     1. if (valueTotal == valueMonth && valueMonth == valueDay)   
   •Funções:   
-                  void rankingEnade(int value) 
+                   void rankingEnade(int value) 
+
+***
 
 
 4) Chaves:
