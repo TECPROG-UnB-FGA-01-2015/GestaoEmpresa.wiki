@@ -25,9 +25,9 @@ Documento de estilo e design
 
 
 3) Parênteses:   
-  •Condicionais:   
+  1. •Condicionais:   
     1. if (valueTotal == valueMonth && valueMonth == valueDay)   
-  •Funções:   
+  > •Funções:   
     2. void rankingEnade(int value) 
 
 
