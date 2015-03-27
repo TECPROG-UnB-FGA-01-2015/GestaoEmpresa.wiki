@@ -35,18 +35,17 @@ Documento de estilo e design
 ***
 
 4) Chaves:
-- Deve-se abrir as chaves na linha abaixo:
-  1. Condicionais:
+  1.   Condicionais:   
   _if (valueTotal == valueMonth and valueMonth == valueDay)_   
   _{_   
     _// Do Something_  
   _}_   
-  2. Em funções:
+  2. Em funções:   
   _type_of_function myFunction(type_of_argument argument)_   
   _{_   
     _// Do Something Else_   
   _}_   
-  3. Em classes:
+  3. Em classes:   
   _class SchoolEnade_   
   _{_    
     _// To Do_   
