@@ -6,16 +6,16 @@ Técnicas de Programação
 Grupo 4
 Documento de estilo e design
 
-1) Nomes:
-- Todas as variáveis devem ter seus nomes em inglês;
-- Todas as branches, commits e issues devem ser escritos em inglês;
-- Os nomes de variáveis devem ser escritos na regra “mixedCase”, com nomes significativos:
+1) Names
+- All variables must have their names in english;
+- All branches, commits and issues must be written in english;
+- The variable names must be written on “mixedCase” rule, with significant names:
   1. _float thisIsAVariable;_
-- Os nomes de funções devem ser escritos na regra “mixedCase”, com nomes significativos:
+- The function names must be written on “mixedCase” rule, with significant names:
   1. _void methodOne;_
-- Os nomes de classes devem seguir a regra CamelCase:
+- The class names must follow the CamelCase rule:
   1. _class MyClass;_
-- Os nomes de constantes devem ser com letras maiúsculas, separando as palavras por um ‘_’:
+- The constant names must be written with capital letters, separating the words with ‘_’:
   1. _const int NUMBER_PEOPLE;_
 
 ***
