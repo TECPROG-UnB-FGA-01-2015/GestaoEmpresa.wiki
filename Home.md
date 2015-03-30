@@ -9,13 +9,13 @@ Documento de estilo e design
 1) Names
 - Every variable must have their names in english;
 - Every branch, commit and issue must be written in english;
-- The variable names must be written on “mixedCase” rule, with significant names:   
+- The variable names must be written on “mixedCase” rule, with significant names:
   1. _float thisIsAVariable;_
-- The function names must be written on “mixedCase” rule, with significant names:   
+- The function names must be written on “mixedCase” rule, with significant names:
   1. _void methodOne;_
-- The class names must follow the CamelCase rule:   
+- The class names must follow the CamelCase rule:
   1. _class MyClass;_
-- The constant names must be written with capital letters, separating the words with ‘_’:   
+- The constant names must be written with capital letters, separating the words with ‘_’:
   1. _const int NUMBER_PEOPLE;_
 
 ***
