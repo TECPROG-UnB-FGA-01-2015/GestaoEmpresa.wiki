@@ -20,8 +20,8 @@ Documento de estilo e design
 
 ***
 
-2) Strings:   
-- It must be used double quotation mark ("") instead of single quotation mark ('') in all possible cases:   
+2) Strings:
+- It must be used double quotation mark ("") instead of single quotation mark ('') in all possible cases:
   1. str = "My new string with double quotes"
 
 ***
