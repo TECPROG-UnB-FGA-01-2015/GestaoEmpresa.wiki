@@ -74,7 +74,7 @@ block of comment*/
 ***
 
 6) Line break
-- There should not be an extra line break between a function declaration and the begining of the code:
+- There should not be an extra line break between a function declaration and the begining of the code:   
       _if(quantityProduct == quantityStorage)_
       _{_
         _// ToDo_
@@ -89,7 +89,7 @@ block of comment*/
       _{_   
          _// ToDo_   
       _}_   
-- There should be a line break between the parameters of the builders:
+- There should be a line break between the parameters of the builders:   
       _public Client(String name,_    
                     _String cpf,_    
                     _String telephone,_    
