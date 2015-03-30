@@ -9,64 +9,68 @@ Documento de estilo e design
 1) Names
 - Every variable must have their names in english;
 - Every branch, commit and issue must be written in english;
-- The variable names must be written on “mixedCase” rule, with significant names:
+- The variable names must be written on “mixedCase” rule, with significant names:   
   1. _float thisIsAVariable;_
-- The function names must be written on “mixedCase” rule, with significant names:
+- The function names must be written on “mixedCase” rule, with significant names:   
   1. _void methodOne;_
-- The class names must follow the CamelCase rule:
+- The class names must follow the CamelCase rule:   
   1. _class MyClass;_
-- The constant names must be written with capital letters, separating the words with ‘_’:
+- The constant names must be written with capital letters, separating the words with ‘_’:   
   1. _const int NUMBER_PEOPLE;_
 
 ***
 
-2) Strings:
-- It must be used double quotation mark ("") instead of single quotation mark ('') in all possible cases:
+2) Strings:   
+- It must be used double quotation mark ("") instead of single quotation mark ('') in all possible cases:   
   1. str = "My new string with double quotes"
 
+***
 
 3) Parenthesis:
-- It must be used on the following cases:
-•	Conditionals:
+- It must be used on the following cases:   
+•	Conditionals:   
 1.	if (valueTotal == valueMonth && valueMonth == valueDay)
-•	Functions:
+•	Functions:   
   2.   void rankingEnade(int value) 
 
+***
 
 4) Keys:
 - It must open the keys on the below line:
-  1. Conditionals:
+  1. Conditionals:   
   if (valueTotal == valueMonth and valueMonth == valueDay)
   {
     // Do Something
   }
-  2. In Functions:
+  2. In Functions:   
   type_of_function myFunction(type_of_argument argument)
   {
     // Do Something Else
   }
-  3. In Classes:
+  3. In Classes:   
   class SchoolEnade
   {
     // To Do
   }
 
+***
+
 5) Spacing:
-- It must be put a blank (' ') on the following cases:
-  1. Conditionals (after if and between the variables):
+- It must be put a blank (' ') on the following cases:   
+  1. Conditionals (after if and between the variables):   
 if (schoolBase > schoolCompare)
-  2. Functions (between the parameters):
+  2. Functions (between the parameters):   
 cleanFields (allFields, personEnterprise)
-  3. When you use the character ‘&’ to indicate parameter passing by reference, it must be put ‘&’ along with the variable name:
+  3. When you use the character ‘&’ to indicate parameter passing by reference, it must be put ‘&’ along with the variable name:   
 void schoolDepartmentRanking (int &referenceVariable)
-   4. Comment:
+   4. Comment:   
   1. // This method is responsible to calculate ENADE's grades
   2. /* This method is responsible to show ENADE's grades
 with University's Name, University's City and University's State*/
    5. Math Operations:
   1. (value * amount) / (quantityPeople + quantityEmployees)
   2. (“The month value is” + valueMonth);
-- It shouldn't put a blank character after Parenthesis or double quotation mark:
+- It shouldn't put a blank character after Parenthesis or double quotation mark:   
   strWarning = (“Type Again:”);_
 
 ***
@@ -77,7 +81,7 @@ with University's Name, University's City and University's State*/
       _{_
         _// ToDo_
       _}_
-- There should be an extra line break between programming blocks:
+- There should be an extra line break between programming blocks:   
       _for(estado = 0; estado < numeroEstadosPais; estado = estado + 1)_   
       _{_   
          _// ToDo_   
@@ -100,7 +104,7 @@ with University's Name, University's City and University's State*/
 ***
 
 7) Comments:
-- Every function must have an explanatory comment block in english starting with ‘/*’ and ending with ‘*/’:
+- Every function must have an explanatory comment block in english starting with ‘/*’ and ending with ‘*/’:   
   1. _/* This function calculates the profit_
 _of the month in the sales department */_
 
