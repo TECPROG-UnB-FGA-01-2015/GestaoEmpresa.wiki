@@ -27,8 +27,8 @@ Documento de estilo e design
 ***
 
 3) Parenthesis:
-- It must be used on the following cases:   
-•	Conditionals:   
+- It must be used on the following cases:
+•	Conditionals:
 1.	if (valueTotal == valueMonth && valueMonth == valueDay)   
 •	Functions:   
   2.   void rankingEnade(int value) 
