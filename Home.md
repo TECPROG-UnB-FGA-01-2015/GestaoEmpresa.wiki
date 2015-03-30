@@ -31,27 +31,27 @@ Documento de estilo e design
 •	Conditionals:
 1.	if (valueTotal == valueMonth && valueMonth == valueDay)   
 •	Functions:   
-  2.   void rankingEnade(int value) 
+2.   void rankingEnade(int value) 
 
 ***
 
 4) Keys:
 - It must open the keys on the below line:
   1. Conditionals:   
-  if (valueTotal == valueMonth and valueMonth == valueDay)
-  {
-    // Do Something
+  if (valueTotal == valueMonth and valueMonth == valueDay)   
+  {   
+    // Do Something   
   }
   2. In Functions:   
-  type_of_function myFunction(type_of_argument argument)
-  {
-    // Do Something Else
-  }
+  type_of_function myFunction(type_of_argument argument)   
+  {   
+    // Do Something Else   
+  }   
   3. In Classes:   
-  class SchoolEnade
-  {
-    // To Do
-  }
+  class SchoolEnade   
+  {   
+    // To Do   
+  }   
 
 ***
 
