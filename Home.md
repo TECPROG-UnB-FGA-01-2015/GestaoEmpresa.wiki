@@ -21,55 +21,53 @@ Documento de estilo e design
 ***
 
 2) Strings:
-- Deve-se usar aspas duplas("") em vez de ('') em todos os casos possíveis:
-  1. _observationDespense = "Essa compra foi realizada mês passado."_
+- It must be used double quotation mark ("") instead of single quotation mark ('') in all possible cases:
+  1. str = "My new string with double quotes"
 
-***
 
-3) Parênteses:   
-  1. •Condicionais:   
-    1. if (valueTotal == valueMonth && valueMonth == valueDay)   
-  •Funções:   
-                   void rankingEnade(int value) 
+3) Parenthesis:
+- It must be used on the following cases:
+•	Conditionals:
+1.	if (valueTotal == valueMonth && valueMonth == valueDay)
+•	Functions:
+  2.   void rankingEnade(int value) 
 
-***
 
-4) Chaves:
-  1.   Condicionais:   
-  _if (valueTotal == valueMonth and valueMonth == valueDay)_   
-  _{_   
-    _// Do Something_  
-  _}_   
-  2. Em funções:   
-  _type_of_function myFunction(type_of_argument argument)_   
-  _{_   
-    _// Do Something Else_   
-  _}_   
-  3. Em classes:   
-  _class SchoolEnade_   
-  _{_    
-    _// To Do_   
-  _}_    
+4) Keys:
+- It must open the keys on the below line:
+  1. Conditionals:
+  if (valueTotal == valueMonth and valueMonth == valueDay)
+  {
+    // Do Something
+  }
+  2. In Functions:
+  type_of_function myFunction(type_of_argument argument)
+  {
+    // Do Something Else
+  }
+  3. In Classes:
+  class SchoolEnade
+  {
+    // To Do
+  }
 
-***
-
-5) Espaçamento:
-- Deve-se colocar um espaço em branco (' ') nos seguintes casos:
-  1. Condicionais (após o if e entre as variáveis):
-_if (schoolBase > schoolCompare)_
-  2. Funções (entre os parâmetros):
-_cleanFields (allFields, personEnterprise)_
-  3. Ao utilizar o caractere ‘&’ para indicar passagem de parâmetro por referência, deve ser colocar o ‘&’ junto com o nome da variável:
-_void schoolDepartmentRanking (int &referenceVariable)_
-  4. Comentário:
-     1. _// This is important_
-     2. _/* This is a two-line_
-block of comment*/
-  5. Operação matemática:
-     1. _(value * amount) / (quantityPeople + quantityEmployees)_
-     2. _(“O valor do mês é” + valueMonth);_
-- Não deve-se colocar um espaço em branco após um parênteses ou aspas duplas:
-  _strWarning = (“Digite novamente!”);_
+5) Spacing:
+- It must be put a blank (' ') on the following cases:
+  1. Conditionals (after if and between the variables):
+if (schoolBase > schoolCompare)
+  2. Functions (between the parameters):
+cleanFields (allFields, personEnterprise)
+  3. When you use the character ‘&’ to indicate parameter passing by reference, it must be put ‘&’ along with the variable name:
+void schoolDepartmentRanking (int &referenceVariable)
+   4. Comment:
+  1. // This method is responsible to calculate ENADE's grades
+  2. /* This method is responsible to show ENADE's grades
+with University's Name, University's City and University's State*/
+   5. Math Operations:
+  1. (value * amount) / (quantityPeople + quantityEmployees)
+  2. (“The month value is” + valueMonth);
+- It shouldn't put a blank character after Parenthesis or double quotation mark:
+  strWarning = (“Type Again:”);_
 
 ***
 
