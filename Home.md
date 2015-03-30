@@ -28,10 +28,10 @@ Documento de estilo e design
 
 3) Parenthesis:
 - It must be used on the following cases:
-  1. Conditionals:
-    if (valueTotal == valueMonth && valueMonth == valueDay)   
+  1. Conditionals:   
+    if (valueTotal == valueMonth && valueMonth == valueDay)
   2. Functions:   
-    void rankingEnade(int value) 
+    void rankingEnade(int value)
 
 ***
 
