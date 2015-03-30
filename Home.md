@@ -7,8 +7,8 @@ Grupo 4
 Documento de estilo e design
 
 1) Names
-- All variables must have their names in english;
-- All branches, commits and issues must be written in english;
+- Every variables must have their names in english;
+- Every branches, commits and issues must be written in english;
 - The variable names must be written on “mixedCase” rule, with significant names:
   1. _float thisIsAVariable;_
 - The function names must be written on “mixedCase” rule, with significant names:
@@ -100,9 +100,9 @@ with University's Name, University's City and University's State*/
 ***
 
 7) Comments:
-- All function must have an explanatory comment block in english starting with ‘/*’ and ending with ‘*/’:
+- Every function must have an explanatory comment block in english starting with ‘/*’ and ending with ‘*/’:
   1. _/* This function calculates the profit_
 _of the month in the sales department */_
 
-- All block has an explanatory comment
+- Every block has an explanatory comment
   2. _// This sum calculates the amount of money_
