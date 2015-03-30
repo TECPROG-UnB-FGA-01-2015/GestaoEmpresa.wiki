@@ -118,4 +118,5 @@ _of the month in the sales department */_
 - Every file must have a header containing one line with the name of the file and another with the purpose of the file:     
   1. _/************************************************_    
      _* File: JuridicalClient.java_    
-     _* Purpose: JuridicalClient class implementation */_   
+     _* Purpose: JuridicalClient class implementation_   
+     _*************************************************/
