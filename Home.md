@@ -101,9 +101,10 @@ block of comment*/
 
 ***
 
-7) Comentários:
-- Toda função deve ter um bloco de comentário em inglês explicativo iniciando com ‘/*’ e finalizando com ‘*/’:
+7) Comments:
+- All function must have an explanatory comment block in english starting with ‘/*’ and ending with ‘*/’:
   1. _/* This function calculates the profit_
 _of the month in the sales department */_
-- Todo bloco possui um comentário explicativo
+
+- All block has an explanatory comment
   2. _// This sum calculates the amount of money_
