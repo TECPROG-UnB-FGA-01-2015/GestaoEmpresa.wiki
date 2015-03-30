@@ -7,8 +7,8 @@ Grupo 4
 Documento de estilo e design
 
 1) Names
-- Every variables must have their names in english;
-- Every branches, commits and issues must be written in english;
+- Every variable must have their names in english;
+- Every branch, commit and issue must be written in english;
 - The variable names must be written on “mixedCase” rule, with significant names:
   1. _float thisIsAVariable;_
 - The function names must be written on “mixedCase” rule, with significant names:
