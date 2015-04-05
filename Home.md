@@ -100,7 +100,18 @@ with University's Name, University's City and University's State*/
                     _Address address)_     
       _{_    
           _// Constructor_   
-      _}_   
+      _}_      
+ - There should be a line break after the header of a class
+         _/**********************************************************_     
+          _* File: GestaoEmpresa.java_   
+          _* Purpose: Main menu of the program._    
+          _*********************************************************/_     
+           
+          _public class GestaoEmpresa_
+          _{_
+             _// Class declaration_
+          _}_
+
 
 ***
 
