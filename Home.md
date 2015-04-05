@@ -78,10 +78,12 @@ Stylesheet and design document
 
           void schoolDepartmentRanking(int &referenceVariable)
    4. Comment:     
-   
+  
        1. One line comment:   
+
                // This method is responsible to calculate ENADE's grades   
        2. More than one line comment:   
+
                 /* This method is responsible to show ENADE's grades   
                  * with University's Name, University's City and    
                  * University's State */   
