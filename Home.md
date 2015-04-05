@@ -11,7 +11,10 @@ Stylesheet and design document
 - Every variable must have their names in english;
 - Every branch, commit and issue must be written in english;
 - The variable names must be written on “mixedCase” rule, with significant names:
-  1. _float thisIsAVariable;_
+     
+       float thisIsAVariable;    
+
+
 - The function names must be written on “mixedCase” rule, with significant names:
   1. _void methodOne;_
 - The class names must follow the CamelCase rule:
