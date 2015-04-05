@@ -155,5 +155,5 @@ Stylesheet and design document
 
              /************************************************
               * File: JuridicalClient.java    
-              * Purpose: JuridicalClient class implementation   
+              * Purpose: JuridicalClient class implementation.   
               *************************************************/
