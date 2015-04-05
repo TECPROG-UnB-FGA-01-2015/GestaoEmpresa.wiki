@@ -14,7 +14,6 @@ Stylesheet and design document
      
            float thisIsAVariable;    
 
-
 - The function names must be written on “mixedCase” rule, with significant names:
   1. _void methodOne;_
 - The class names must follow the CamelCase rule:
