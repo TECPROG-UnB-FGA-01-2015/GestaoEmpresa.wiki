@@ -107,10 +107,10 @@ with University's Name, University's City and University's State*/
           _* Purpose: Main menu of the program._    
           _*********************************************************/_     
            
-          _public class GestaoEmpresa_
-          _{_
-             _// Class declaration_
-          _}_
+          public class GestaoEmpresa
+          {
+             // Class declaration
+          }
 
 
 ***
