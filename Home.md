@@ -73,10 +73,10 @@ Stylesheet and design document
           if (schoolBase > schoolCompare)
   2. Functions (between the parameters):   
 
-          cleanFields (allFields, personEnterprise)
+          cleanFields(allFields, personEnterprise)
   3. When you use the character ‘&’ to indicate parameter passing by reference, it must be put ‘&’ along with the variable name:   
 
-          void schoolDepartmentRanking (int &referenceVariable)
+          void schoolDepartmentRanking(int &referenceVariable)
    4. Comment:   
 
            1. One line comment:
