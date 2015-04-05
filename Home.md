@@ -15,7 +15,7 @@ Stylesheet and design document
            float thisIsAVariable;    
 
 - The function names must be written on “mixedCase” rule, with significant names:
-  1. _void methodOne;_
+             void methodOne;
 - The class names must follow the CamelCase rule:
   1. _class MyClass;_
 - The constant names must be written with capital letters, separating the words with ‘_’:
