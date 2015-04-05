@@ -152,6 +152,7 @@ Stylesheet and design document
 
 8) Header:
 - Every file must have a header containing one line with the name of the file and another with the purpose of the file:     
+
              /************************************************
              * File: JuridicalClient.java    
              * Purpose: JuridicalClient class implementation   
