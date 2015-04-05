@@ -13,20 +13,22 @@ Stylesheet and design document
 - The variable names must be written on “mixedCase” rule, with significant names:
      
            float thisIsAVariable;    
-
 - The function names must be written on “mixedCase” rule, with significant names:
 
              void methodOne;
 - The class names must follow the CamelCase rule:
-  1. _class MyClass;_
+
+              class MyClass;
 - The constant names must be written with capital letters, separating the words with ‘_’:
-  1. _const int NUMBER_PEOPLE;_
+
+              const int NUMBER_PEOPLE;
 
 ***
 
 2) Strings:
 - It must be used double quotation mark ("") instead of single quotation mark ('') in all possible cases:
-  1. str = "My new string with double quotes"
+
+              askClientName = "Escreva o nome do cliente: ";
 
 ***
 
