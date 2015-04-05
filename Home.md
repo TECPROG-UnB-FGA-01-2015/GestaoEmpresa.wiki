@@ -119,4 +119,4 @@ _of the month in the sales department */_
   1. _/************************************************_    
      _* File: JuridicalClient.java_    
      _* Purpose: JuridicalClient class implementation_   
-     _*************************************************/
+     _*************************************************/_
