@@ -12,7 +12,7 @@ Stylesheet and design document
 - Every branch, commit and issue must be written in english;
 - The variable names must be written on “mixedCase” rule, with significant names:
      
-       float thisIsAVariable;    
+           float thisIsAVariable;    
 
 
 - The function names must be written on “mixedCase” rule, with significant names:
