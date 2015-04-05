@@ -35,24 +35,28 @@ Stylesheet and design document
 3) Parenthesis:
 - It must be used on the following cases:
   1. Conditionals:   
-    if (valueTotal == valueMonth && valueMonth == valueDay)
+
+       if (valueTotal == valueMonth && valueMonth == valueDay)
   2. Functions:   
-    void rankingEnade(int value)
+
+        void rankingEnade(int value)
 
 ***
 
 4) Braces:
 - It must open the keys on the below line:
-  1. Conditionals:   
-  if (valueTotal == valueMonth and valueMonth == valueDay)   
-  {   
-    // Do Something   
-  }
+  1. Conditionals: 
+  
+    if (valueTotal == valueMonth and valueMonth == valueDay)   
+    {   
+      // Do Something   
+    }
   2. In Functions:   
-  type_of_function myFunction(type_of_argument argument)   
-  {   
-    // Do Something Else   
-  }   
+
+    type_of_function myFunction(type_of_argument argument)   
+    {   
+      // Do Something Else   
+    }   
   3. In Classes:   
   class SchoolEnade   
   {   
