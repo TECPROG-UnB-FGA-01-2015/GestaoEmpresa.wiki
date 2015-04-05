@@ -77,8 +77,8 @@ Stylesheet and design document
   3. When you use the character ‘&’ to indicate parameter passing by reference, it must be put ‘&’ along with the variable name:   
 
           void schoolDepartmentRanking(int &referenceVariable)
-   4. Comment:   
-
+   4. Comment:     
+   
            1. One line comment:
               // This method is responsible to calculate ENADE's grades
            2. More than one line comment:
