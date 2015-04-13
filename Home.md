@@ -81,7 +81,7 @@ Stylesheet and design document
   
        1. One line comment:   
 
-               // This method is responsible to calculate ENADE's grades   
+                // This method is responsible to calculate ENADE's grades   
        2. More than one line comment:   
 
                 /* This method is responsible to show ENADE's grades   
