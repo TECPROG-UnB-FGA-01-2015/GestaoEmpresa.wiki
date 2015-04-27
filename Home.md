@@ -1,48 +1,65 @@
 # Welcome to the GestaoEmpresa wiki!
+
 ## Programming Techniques
-## Group 4
+## Group 4: 
+## Eduardo Moreira
+## Henrique Augusto
+## Omar Faria
+## Matheus Silva
 
 ### Class division during activities between group members
 
-Packages of classes:
+**Packages of classes:**
 
 First:
-* Cliente -> Client
-* ClienteFísico -> PhysicalClient
-* ClienteJurídico -> JuridicalClient
-* Endereco -> Address
-* Funcionario -> Employee
-* ControleCliente -> ClientController
-* ControleFuncionário -> EmployeeController
-* GestaoEmpresa -> EnterpriseManagement
-* TelaContatos -> ContactView
+_* Cliente -> Client_
+_* ClienteFísico -> PhysicalClient_
+_* ClienteJurídico -> JuridicalClient_
+_* Endereco -> Address_
+_* Funcionario -> Employee_
+_* ControleCliente -> ClientController_
+_* ControleFuncionário -> EmployeeController_
+_* GestaoEmpresa -> EnterpriseManagement_
+_* TelaContatos -> ContactView_
 
 Second:
-* Compra -> Purhcase
-* Venda -> Sale
-* Transacao -> Transaction
-* ControleTransacao -> TransactionController
-* TelaHistoricoVendaCompra -> SalePurchaseHistoricView
-* TelaVendaCompra -> SalePurchaseView
+_* Compra -> Purhcase_
+_* Venda -> Sale_
+_* Transacao -> Transaction_
+_* ControleTransacao -> TransactionController_
+_* TelaHistoricoVendaCompra -> SalePurchaseHistoricView_
+_* TelaVendaCompra -> SalePurchaseView_
 
 Third:
-* Fornecedor -> Supplier
-* FornecedorFisico -> PhysicalSupplier
-* FornecedorJuridico -> JuridicalSupplier
-* ControleFornecedor -> SupplierController
-* TelaDadosContatos -> ContactDataView
-* TelaEstoque -> StockView
+_* Fornecedor -> Supplier_
+_* FornecedorFisico -> PhysicalSupplier_
+_* FornecedorJuridico -> JuridicalSupplier_
+_* ControleFornecedor -> SupplierController_
+_* TelaDadosContatos -> ContactDataView_
+_* TelaEstoque -> StockView_
+
+**Activities:**
 
 Forth:
-* Produto -> Product
-* Despesa -> Expense
-* ControleEstoque -> StockController
-* ControleDespesa -> ExpenseController
-* TelaDadosDespesas -> ExpenseDataView
-* TelaDadosProdutos -> ProductDataView
-* TelaDespesas -> ExpenseView
+_* Produto -> Product_
+_* Despesa -> Expense_
+_* ControleEstoque -> StockController_
+_* ControleDespesa -> ExpenseController_
+_* TelaDadosDespesas -> ExpenseDataView_
+_* TelaDadosProdutos -> ProductDataView_
+_* TelaDespesas -> ExpenseView_
 
+First to Forth Activity:
+* Eduardo: First Package
+* Henrique: Second Package
+* Matheus: Third Package
+* Omar: Forth Package
 
+Fifth Activivy:
+* Eduardo: Second Package
+* Henrique: Forth Package
+* Matheus: Forth Package
+* Omar: Third Package
 
 ### Stylesheet and design document
 
