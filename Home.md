@@ -49,7 +49,7 @@ First to Forth Activity:
 * Matheus: Third Package
 * Omar: Forth Package
 
-Fifth Activivy:
+Fifth Activity:
 * Eduardo: Second Package
 * Henrique: Forth Package
 * Matheus: Forth Package
