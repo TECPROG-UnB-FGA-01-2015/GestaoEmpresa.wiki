@@ -1,57 +1,51 @@
 # Welcome to the GestaoEmpresa wiki!
-
-## Programming Techniques
-## Group 4: 
-## Eduardo Moreira
-## Henrique Augusto
-## Omar Faria
-## Matheus Silva
+## Group 4
 
 ### Class division during activities between group members
 
 **Packages of classes:**
 
-First:
-_* Cliente -> Client_
-_* ClienteFísico -> PhysicalClient_
-_* ClienteJurídico -> JuridicalClient_
-_* Endereco -> Address_
-_* Funcionario -> Employee_
-_* ControleCliente -> ClientController_
-_* ControleFuncionário -> EmployeeController_
-_* GestaoEmpresa -> EnterpriseManagement_
-_* TelaContatos -> ContactView_
+First:         
+* _Cliente -> Client_    
+* _ClienteFísico -> PhysicalClient_    
+* _ClienteJurídico -> JuridicalClient_   
+* _Endereco -> Address_    
+* _Funcionario -> Employee_   
+* _ControleCliente -> ClientController_    
+* _ControleFuncionário -> EmployeeController_     
+* _GestaoEmpresa -> EnterpriseManagement_     
+* _TelaContatos -> ContactView_     
+    
+Second:    
+* _Compra -> Purhcase_    
+* _Venda -> Sale_    
+* _Transacao -> Transaction_    
+* _ControleTransacao -> TransactionController_    
+* _TelaHistoricoVendaCompra -> SalePurchaseHistoricView_    
+* _TelaVendaCompra -> SalePurchaseView_    
+    
+Third:    
+* _Fornecedor -> Supplier_    
+* _FornecedorFisico -> PhysicalSupplier_    
+* _FornecedorJuridico -> JuridicalSupplier_        
+* _ControleFornecedor -> SupplierController_    
+* _TelaDadosContatos -> ContactDataView_    
+* _TelaEstoque -> StockView_    
 
-Second:
-_* Compra -> Purhcase_
-_* Venda -> Sale_
-_* Transacao -> Transaction_
-_* ControleTransacao -> TransactionController_
-_* TelaHistoricoVendaCompra -> SalePurchaseHistoricView_
-_* TelaVendaCompra -> SalePurchaseView_
+Forth:    
+* _Produto -> Product_    
+* _Despesa -> Expense_    
+* _ControleEstoque -> StockController_    
+* _ControleDespesa -> ExpenseController_    
+* _TelaDadosDespesas -> ExpenseDataView_    
+* _TelaDadosProdutos -> ProductDataView_    
+* _TelaDespesas -> ExpenseView_    
 
-Third:
-_* Fornecedor -> Supplier_
-_* FornecedorFisico -> PhysicalSupplier_
-_* FornecedorJuridico -> JuridicalSupplier_
-_* ControleFornecedor -> SupplierController_
-_* TelaDadosContatos -> ContactDataView_
-_* TelaEstoque -> StockView_
+**Activities:**    
 
-**Activities:**
-
-Forth:
-_* Produto -> Product_
-_* Despesa -> Expense_
-_* ControleEstoque -> StockController_
-_* ControleDespesa -> ExpenseController_
-_* TelaDadosDespesas -> ExpenseDataView_
-_* TelaDadosProdutos -> ProductDataView_
-_* TelaDespesas -> ExpenseView_
-
-First to Forth Activity:
-* Eduardo: First Package
-* Henrique: Second Package
+First to Forth Activity:    
+* Eduardo: First Package    
+* Henrique: Second Package    
 * Matheus: Third Package
 * Omar: Forth Package
 
@@ -60,6 +54,10 @@ Fifth Activivy:
 * Henrique: Forth Package
 * Matheus: Forth Package
 * Omar: Third Package
+
+
+***
+
 
 ### Stylesheet and design document
 
