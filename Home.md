@@ -1,10 +1,50 @@
 # Welcome to the GestaoEmpresa wiki!
+## Programming Techniques
+## Group 4
 
-## Stylesheet and design document:
+### Class division during activities between group members
 
-Programming Techniques
-Group 4
-Stylesheet and design document
+Packages of classes:
+
+First:
+* Cliente -> Client
+* ClienteFísico -> PhysicalClient
+* ClienteJurídico -> JuridicalClient
+* Endereco -> Address
+* Funcionario -> Employee
+* ControleCliente -> ClientController
+* ControleFuncionário -> EmployeeController
+* GestaoEmpresa -> EnterpriseManagement
+* TelaContatos -> ContactView
+
+Second:
+* Compra -> Purhcase
+* Venda -> Sale
+* Transacao -> Transaction
+* ControleTransacao -> TransactionController
+* TelaHistoricoVendaCompra -> SalePurchaseHistoricView
+* TelaVendaCompra -> SalePurchaseView
+
+Third:
+* Fornecedor -> Supplier
+* FornecedorFisico -> PhysicalSupplier
+* FornecedorJuridico -> JuridicalSupplier
+* ControleFornecedor -> SupplierController
+* TelaDadosContatos -> ContactDataView
+* TelaEstoque -> StockView
+
+Forth:
+* Produto -> Product
+* Despesa -> Expense
+* ControleEstoque -> StockController
+* ControleDespesa -> ExpenseController
+* TelaDadosDespesas -> ExpenseDataView
+* TelaDadosProdutos -> ProductDataView
+* TelaDespesas -> ExpenseView
+
+
+
+### Stylesheet and design document
 
 
 1) Names
